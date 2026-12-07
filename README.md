@@ -7,7 +7,7 @@ There are two sides to it:
 * **The Android app** (`app/`) is for drivers. It detects potholes and road cracks with an on-device YOLO model trained on 7,706 photos of Indian roads (RDD2020), confirms them with the accelerometer, tags them with GPS and reports them. It also warns you out loud about potholes other drivers already found. No mount? **Pocket mode** feels potholes with the accelerometer and GPS alone, with the phone in a pocket or a holder.
 * **The backend** (`backend/`) is a Node.js API plus the **RoadGuard Control** web dashboard for city road teams: a fix queue, a map, crew assignment, contractor accountability, history and insights. Every hazard also gets a public page anyone can share.
 
----
+----
 
 ## Run it in 5 minutes
 
